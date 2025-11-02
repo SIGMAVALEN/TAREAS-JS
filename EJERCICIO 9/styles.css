@@ -1,0 +1,6 @@
+.movible {
+  width: 100px;
+  height: 50px;
+  background-color: red;
+  transition: margin-left 0.3s;
+}

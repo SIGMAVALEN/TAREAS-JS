@@ -1,0 +1,8 @@
+.caja {
+  width: 200px;
+  height: 100px;
+  border: 1px solid #000;
+}
+
+.fondo-amarillo { background-color: yellow; }
+.fondo-celeste { background-color: lightblue; }
